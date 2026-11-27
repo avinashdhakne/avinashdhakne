@@ -1,10 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=190&section=header&text=Avinash%20Dhakne&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Quality%20Engineer%20%C2%B7%20Test%20Automation%20%C2%B7%20CI%2FCD&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Dhakne · Quality Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=190&section=header&text=Avinash%20Dhakne&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Automation%20%C2%B7%20CI%2FCD%20%C2%B7%20Cloud%20%C2%B7%20Data%20%C2%B7%20AI&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Dhakne · Automation · CI/CD · Cloud · Data · AI" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=I+break+things+on+purpose+so+customers+never+do.;Release+quality+%C2%B7+CI%2FCD+%C2%B7+Performance+at+scale;Python+%C2%B7+SQL+%C2%B7+PowerShell+%C2%B7+Docker+%C2%B7+Linux;Building+reliable+software%2C+one+pipeline+at+a+time" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=640&lines=Automating+the+boring+stuff+at+enterprise+scale;CI%2FCD+%C2%B7+Cloud+%C2%B7+Data+%C2%B7+Performance;Computer+vision+%C2%B7+Speech+ML+%C2%B7+Local+LLM+agents;Python+%C2%B7+SQL+%C2%B7+PowerShell+%C2%B7+Docker+%C2%B7+Azure" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -18,17 +18,18 @@
 
 ## About me
 
-I'm a **Quality Engineer** on an enterprise **regulatory-reporting and risk platform used by banks**. I own release quality end to end and build the CI automation that catches regressions, upgrade failures and performance problems before they reach customers.
+I'm an engineer who enjoys **automation, infrastructure and AI**. By day I'm a **Quality Engineer** on an enterprise **regulatory-reporting and risk platform used by banks**, where I build CI/CD pipelines, automation tooling and performance analysis for large-scale data systems. Outside work, I build machine-learning, computer-vision and LLM projects.
 
-- **Release quality:** test strategy, regression, and upgrade and migration testing for a regulatory risk module
-- **CI/CD:** TeamCity pipelines for upgrade, regression and performance testing across Oracle and SQL Server
-- **Automation:** cross-platform report-validation tooling that runs Windows Excel checks from Linux CI agents
-- **AI-assisted engineering:** daily use of AI coding agents for investigation and automation, with every change reviewed
+#### What I work on
 
-My long-term direction is **SDET → Software Engineer**: writing more code that tests code, and more code that ships.
+- ⚙️ **Automation & scripting:** Python, PowerShell and SQL tooling that removes manual work, including a cross-platform bridge that drives Windows Excel from Linux CI agents
+- 🚀 **CI/CD & DevOps:** created 53 and maintained 131 TeamCity pipelines running on Docker, Linux and Azure VMs
+- 📊 **Data & performance:** analysing database and batch performance on datasets of 150M+ records with Oracle, SQL Server and Grafana
+- 🤖 **AI & ML:** computer vision, speech-emotion models and local LLM agents, plus daily use of AI coding agents at work
+- 🛡️ **Systems:** low-level file-system parsing and forensics
+- ✅ **Quality engineering:** release ownership, regression and upgrade testing across multiple databases
 
-> [!NOTE]
-> Most of my professional work lives in private enterprise repositories. This profile hosts my personal, academic and hackathon projects.
+I'm growing toward **software engineering**: writing more product code and owning features end to end.
 
 <br />
 
@@ -52,7 +53,7 @@ My long-term direction is **SDET → Software Engineer**: writing more code that
 </p>
 
 <p align="center">
-  <sub><b>Testing &amp; quality</b> · test strategy · regression · upgrade &amp; migration · performance · data validation · release validation</sub>
+  <sub><b>Focus areas</b> · automation · CI/CD · cloud · data &amp; performance · AI/ML · quality engineering</sub>
 </p>
 
 <br />
@@ -105,7 +106,7 @@ My long-term direction is **SDET → Software Engineer**: writing more code that
 <br />
 
 <p align="center">
-  <b>Open to SDET, QA Automation and Quality Engineering roles</b><br />
+  <b>Open to SDET, automation and software engineering roles</b><br />
   <sub>Pune · open to relocation or remote · <a href="mailto:asdhakne21@gmail.com">asdhakne21@gmail.com</a></sub>
 </p>
 
