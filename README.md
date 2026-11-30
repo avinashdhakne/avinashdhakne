@@ -96,18 +96,11 @@ I'm growing toward **software engineering**: writing more product code and ownin
 </table>
 
 <br />
-
-## Highlights
-
-- 🏆 **Hackathon:** Winner, Z-HACKS (2022), team of four
-- 📄 **Publication:** Co-author, *Improve Communication Skills Using AI*, IEEE ESCI 2023
-- 🧩 **Problem solving:** 350 LeetCode problems solved, contest rating ~1490
-
 <br />
 
 <p align="center">
   <b>Open to SDET, automation and software engineering roles</b><br />
-  <sub>Pune · open to relocation or remote · <a href="mailto:asdhakne21@gmail.com">asdhakne21@gmail.com</a></sub>
+  <sub>Pune <a href="mailto:asdhakne21@gmail.com">asdhakne21@gmail.com</a></sub>
 </p>
 
 <!-- Footer -->
